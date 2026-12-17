@@ -148,7 +148,7 @@ class Mixer(nn.Module):
             token_mixer_for_spatial=SLGCA,
             token_mixer_for_fourier=FourierBlock,
             token_mixer_for_wavelet=WaveletAttention,
-            token_mixer_for_pool=nn.identity,
+            token_mixer_for_pool=nn.Identity,
             branch_ratio=0.25,
             expand_ratio=1
     ):
